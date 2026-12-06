@@ -646,9 +646,6 @@ UPLOAD_PAGE_HTML = """
         <select id="fileSelect"></select>
 
         <button id="dlVbsBtn" class="btn btn-blue" type="button">Xuất File .VBS [WINDOWS]</button>
-        <div class="hint">
-            Script <b><strong>!</strong></b>.
-        </div>
     </div>
 </div>
 
