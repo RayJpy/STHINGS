@@ -144,7 +144,7 @@ def get_recent_files():
 
 
 VBS_BUILDER_JS = r"""
-    function extractTokenFromFileName(fileName) {
+function extractTokenFromFileName(fileName) {
         const name = String(fileName || '').trim();
         const match = name.match(/[-_]([A-Za-z0-9]+)(?:\.[^.]+)?$/);
         if (match && match[1]) {
@@ -172,7 +172,6 @@ VBS_BUILDER_JS = r"""
         const bslash = String.fromCharCode(92);
         const q = String.fromCharCode(34);
 
-        // Tạo chuỗi VBScript: """" & exeTarget & """ --token """ & tokenName & """"
         const runCmd = q + q + q + q + " & exeTarget & " + q + q + q + " --token " + q + q + q + " & tokenName & " + q + q + q + q;
 
         const lines = [
