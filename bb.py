@@ -635,7 +635,7 @@ UPLOAD_PAGE_HTML = """
     <div class="box">
         <div class="sys-tag"><span class="pulse-dot"></span>STAGER // VBS_GENERATOR</div>
         <h3>Tạo &amp; Tải File .VBS Tự Động</h3>
-        <div class="sub">Chọn file trên server để xuất dropper <strong>.vbs</strong> chạy ngầm với token mặc định.</div>
+        <div class="sub"></div>
 
         <div class="badge-row">
             <span class="badge">TOKEN: <strong>windows</strong></span>
@@ -647,7 +647,7 @@ UPLOAD_PAGE_HTML = """
 
         <button id="dlVbsBtn" class="btn btn-blue" type="button">Xuất File .VBS [WINDOWS]</button>
         <div class="hint">
-            Script <b>.vbs</b> sẽ ghi file vào <b>%APPDATA%\APTC_Service\</b>, cài shortcut vào <b>Startup</b> với tham số <b>--token windows</b>, chạy ẩn không báo lỗi và tự xóa file <b>.vbs</b>.
+            Script <b></b>
         </div>
     </div>
 </div>
