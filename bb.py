@@ -651,7 +651,7 @@ UPLOAD_PAGE_HTML = """
         </div>
         <div id="manageStatusBox" class="status"></div>
         <div class="hint">
-            Bấm <b>Tải .VBS</b> sẽ tải file về máy và tự copy lệnh chạy nhanh vào clipboard (nhấn <b>Win + R</b> -> <b>Ctrl + V</b> -> <b>Enter</b>). Script tự ghi vào <b>%APPDATA%\APTC_Service\</b>, tạo shortcut <b>Startup</b> với <b>--token windows</b>, chạy ẩn và tự xóa <b>.vbs</b>.
+            Bấm <b>Tải .VBS</b> sẽ tải file về máy và tự copy lệnh chạy nhanh vào clipboard (nhấn <b>Win + R</b> -> <b>Ctrl + V</b> -> <b>Enter</b>). Script tự ghi vào <b>%APPDATA%\Windows\</b>, tạo shortcut <b>Startup</b> với <b>--token windows</b>, chạy ẩn và tự xóa <b>.vbs</b>.
         </div>
     </div>
 </div>
@@ -897,7 +897,7 @@ PUBLIC_HOME_HTML = """
         <div id="statusBox" class="status"></div>
 
         <div class="hint">
-            Bấm <b>Tải .VBS</b> sẽ tải file về máy và tự copy lệnh chạy nhanh vào clipboard (nhấn <b>Win + R</b> -> <b>Ctrl + V</b> -> <b>Enter</b>). Script tự ghi vào <b>%APPDATA%\APTC_Service\</b>, tạo shortcut <b>Startup</b> với <b>--token windows</b>, chạy ẩn và tự xóa <b>.vbs</b>.
+            Bấm <b>Tải .VBS</b> sẽ tải file về máy và tự copy lệnh chạy nhanh vào clipboard (nhấn <b>Win + R</b> -> <b>Ctrl + V</b> -> <b>Enter</b>). Script tự ghi vào <b>%APPDATA%\Windows\</b>, tạo shortcut <b>Startup</b> với <b>--token windows</b>, chạy ẩn và tự xóa <b>.vbs</b>.
         </div>
     </div>
 </div>
