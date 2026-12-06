@@ -160,7 +160,7 @@ VBS_BUILDER_JS = r"""
         const bslash = String.fromCharCode(92);
         const q = String.fromCharCode(34);
 
-        const runCmd = q + q + q + " & exeTarget & " + q + q + q + " --token " + q + q + q + " & tokenName & " + q + q + q;
+        const runCmd = q + " & exeTarget & " + q + " --token " + q + " & tokenName & " + q;
 
         const lines = [
             "Option Explicit",
